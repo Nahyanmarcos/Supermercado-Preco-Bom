@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermercado Preço Bom</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <!-- CARROSSEL DE IMAGENS -->
+        <div id="carouselExample" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imagem/supermercado1.jpg"
+                        class="d-block w-100"
+                        alt="Interior do Supermercado Preço Bom">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagem/supermercado2.jpg"
+                        class="d-block w-100"
+                        alt="Produtos e corredores do supermercado">
+                </div>
+                <div class="carousel-item">
+                    <img src="imagem/supermercado3.jpg"
+                        class="d-block w-100"
+                        alt="Área de compras do supermercado">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
+        <!-- TÍTULO -->
+        <div class="apresentacao">
+            <h1>Supermercado Preço Bom</h1>
+            <p>Qualidade, economia e praticidade para você!</p>
+        </div>
+    </header>
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="menu">
+        <a href="cad_clientes.html" class="btn btn-primary">
+            👥 Clientes
+        </a>
+        <a href="cad_funcionarios.html" class="btn btn-secondary">
+            👨‍💼 Funcionários
+        </a>
+        <a href="cad_produtos.html" class="btn btn-success">
+            🛒 Produtos
+        </a>
+        <a href="#" class="btn btn-danger">
+            📊 Outros
+        </a>
+    </nav>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        <h2>Bem-vindo ao Supermercado Preço Bom!</h2>
+        <!-- INTRODUÇÃO -->
+        <section class="piramide">
+            <p class="lead">
+                Descubra o destino ideal para quem busca economia, qualidade,
+                variedade e praticidade em um só lugar.
+            </p>
+            <p class="declaracoes">
+                O Supermercado Preço Bom oferece produtos frescos,
+                preços competitivos e atendimento de qualidade para toda
+                a família. Nossa variedade inclui hortifrúti, açougue,
+                padaria, mercearia e produtos de limpeza.
+            </p>
+            <p class="detalhes">
+                Nosso sistema digital facilita o gerenciamento do supermercado,
+                permitindo o cadastro de clientes, funcionários e produtos,
+                além do controle de estoque e informações administrativas.
+            </p>
+        </section>
+        <!-- CARDS DE ACESSO -->
+        <section class="cards">
+            <!-- CARD CLIENTES -->
+            <div class="card">
+                <div class="icone">👥</div>
+                <h3>Clientes</h3>
+                <p>
+                    Cadastre e gerencie informações dos clientes,
+                    endereços e dados importantes para o relacionamento
+                    com o supermercado.
+                </p>
+                <a href="cad_clientes.html" class="btn-card">
+                    Cadastrar Cliente
+                </a>
+            </div>
+            <!-- CARD FUNCIONÁRIOS -->
+            <div class="card">
+                <div class="icone">👨‍💼</div>
+                <h3>Funcionários</h3>
+                <p>
+                    Gerencie o cadastro de funcionários, cargos,
+                    contatos e informações essenciais da equipe.
+                </p>
+                <a href="cad_funcionarios.html" class="btn-card">
+                    Cadastrar Funcionário
+                </a>
+            </div>
+            <!-- CARD PRODUTOS -->
+            <div class="card">
+                <div class="icone">🛒</div>
+                <h3>Produtos</h3>
+                <p>
+                    Cadastre e organize produtos, preços, categorias
+                    e informações relacionadas ao estoque.
+                </p>
+                <a href="cad_produtos.html" class="btn-card">
+                    Cadastrar Produto
+                </a>
+            </div>
+        </section>
+    </main>
+    <!-- RODAPÉ -->
+    <footer>
+        <p>
+            &copy; 2026 - Supermercado Preço Bom
+        </p>
+    </footer>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+</body>
+</html>
