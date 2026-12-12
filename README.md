@@ -14,6 +14,10 @@ Projeto de um sistema web para um supermercado fictício, desenvolvido com foco 
 - Cadastro de produtos.
 - Organização de informações administrativas.
 
+## 📱 Responsividade
+
+O site foi desenvolvido com design responsivo, adaptando-se a diferentes tamanhos de tela e proporcionando uma boa experiência de navegação em computadores, tablets e celulares.
+
 ## 🛠️ Tecnologias utilizadas
 
 - HTML5
