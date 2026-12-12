@@ -30,4 +30,13 @@ Nahyan Marcos
 
 ## 📸 Capturas de tela
 
-*Adicionar imagens do projeto nesta seção futuramente.*
+## 📸 Capturas de tela
+
+### Página inicial
+![Página inicial](screenshots/home.png)
+
+### Cadastro de clientes
+![Cadastro de clientes](screenshots/clientes.png)
+
+### Cadastro de produtos
+![Cadastro de produtos](screenshots/produtos.png)
